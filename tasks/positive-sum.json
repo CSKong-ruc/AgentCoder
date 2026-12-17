@@ -1,0 +1,42 @@
+{
+  "problem": "Sum the strictly positive numbers in xs, returning zero for an empty list.",
+  "examples": [
+    {
+      "xs": [
+        2,
+        3
+      ],
+      "y": 5
+    },
+    {
+      "xs": [],
+      "y": 0
+    }
+  ],
+  "tests": [
+    {
+      "xs": [
+        3,
+        -4,
+        5
+      ],
+      "y": 8
+    },
+    {
+      "xs": [
+        -2
+      ],
+      "y": 0
+    },
+    {
+      "xs": [
+        0,
+        3,
+        -1,
+        -5,
+        2
+      ],
+      "y": 5
+    }
+  ]
+}
